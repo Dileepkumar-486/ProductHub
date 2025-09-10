@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProductHub - Modern Product Management</title>
+    <meta name="description" content="Discover, manage, and showcase amazing products with ProductHub - a modern, intuitive platform designed for the digital age." />
+    <style>
+      :root {
+        --toast-bg: #ffffff;
+        --toast-color: #1f2937;
+        --toast-border: #e5e7eb;
+      }
+      
+      .dark {
+        --toast-bg: #1f2937;
+        --toast-color: #f9fafb;
+        --toast-border: #374151;
+      }
+      
+      /* Prevent flash of unstyled content */
+      body {
+        visibility: hidden;
+      }
+      
+      body.loaded {
+        visibility: visible;
+      }
+    </style>
+    <script>
+      // Prevent flash of unstyled content
+      document.addEventListener('DOMContentLoaded', function() {
+        document.body.classList.add('loaded');
+      });
+      
+      // Apply theme immediately to prevent flash
+      (function() {
+        const theme = localStorage.getItem('theme') || 'light';
+        if (theme === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
