@@ -92,12 +92,19 @@ const Login = () => {
                 Email Address
               </label>
               <div className="relative">
-                <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 text-slate-400 w-5 h-5" />
+                {/* <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 text-slate-400 w-5 h-5" /> */}
+                <Mail
+    strokeWidth={2.5}
+    className="absolute left-3 top-1/2 transform -translate-y-1/2 
+               text-blue-600 dark:text-blue-400 w-6 h-6"
+  />
+                
+
                 <input
                   id="email"
                   name="email"
                   type="email"
-                  autoComplete="email"
+                  // autoComplete="email"
                   value={formData.email}
                   onChange={handleChange}
                   className={`input pl-10 ${errors.email ? 'border-danger-500 focus:ring-danger-500' : ''}`}
@@ -117,12 +124,17 @@ const Login = () => {
                 Password
               </label>
               <div className="relative">
-                <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 text-slate-400 w-5 h-5" />
+                {/* <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 text-slate-400 w-5 h-5" /> */}
+                <Lock
+    strokeWidth={2.5}
+    className="absolute left-3 top-1/2 transform -translate-y-1/2 
+               text-green-600 dark:text-green-400 w-6 h-6"
+  />
                 <input
                   id="password"
                   name="password"
                   type={showPassword ? 'text' : 'password'}
-                  autoComplete="current-password"
+                  // autoComplete="current-password"
                   value={formData.password}
                   onChange={handleChange}
                   className={`input pl-10 pr-10 ${errors.password ? 'border-danger-500 focus:ring-danger-500' : ''}`}
