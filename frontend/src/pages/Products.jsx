@@ -113,7 +113,7 @@ const Products = () => {
   };
 
   const handleEdit = (product) => {
-    navigate(`/products/${product._id}/edit`);
+    navigate(`/products/${product._id}/edit`,scrollTo(0,0));
   };
 
   const handleDelete = async (product) => {

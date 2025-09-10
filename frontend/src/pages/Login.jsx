@@ -105,6 +105,7 @@ const Login = () => {
                   name="email"
                   type="email"
                   // autoComplete="email"
+                  autoComplete="new-email"
                   value={formData.email}
                   onChange={handleChange}
                   className={`input pl-10 ${errors.email ? 'border-danger-500 focus:ring-danger-500' : ''}`}
